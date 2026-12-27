@@ -45,8 +45,8 @@ My father runs two businesses (custom woodwork/furniture and cement/sand supply)
 ## 📱 App Screenshots
 *(Upload 4–6 screenshots with blurred customer phone numbers/names to `/assets/screens/` in this public repo)*
 
-| Home Dashboard | Customer Ledger | Unit / CFT Calculator | WhatsApp Bill Preview |
-| :---: | :---: | :---: | :---: |
+| Lock Screen| Home Dashboard | Customer Ledger | Unit / CFT Calculator | WhatsApp Bill Preview |
+| :---: | :---: | :---: | :---: | :---: |
 | ![Lock](lock.png) | ![Home](home.png) | ![Ledger](ledger.png) | ![CFT](cft.png) | ![Bill](bill.png) |
 
 ---
