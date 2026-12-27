@@ -47,7 +47,7 @@ My father runs two businesses (custom woodwork/furniture and cement/sand supply)
 
 | Home Dashboard | Customer Ledger | Unit / CFT Calculator | WhatsApp Bill Preview |
 | :---: | :---: | :---: | :---: |
-| ![Home](./assets/screens/home.png) | ![Ledger](./assets/screens/ledger.png) | ![CFT](./assets/screens/cft.png) | ![Bill](./assets/screens/bill.png) |
+| ![Lock](lock.png) | ![Home](home.png) | ![Ledger](ledger.png) | ![CFT](cft.png) | ![Bill](bill.png) |
 
 ---
 
