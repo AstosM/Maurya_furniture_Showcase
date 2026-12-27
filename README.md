@@ -54,7 +54,7 @@ My father runs two businesses (custom woodwork/furniture and cement/sand supply)
 ## 🧪 Testing & Quality Assurance
 To ensure zero financial calculation errors in daily shop operations, the app is verified through both automated and manual testing:
 - **Unit Tests (Jest):** Automated test suites validating currency formatting, date parsing, CFT math, and `Total / Paid / Due` carry-forward edge cases.
-- **Manual QA Workbook:** Structured test cases covering multi-device real-time sync latency, offline behavior, biometric lock fallback, and elderly-user UI accessibility. *(See `/docs/QA_Test_Plan.xlsx` if uploaded)*
+- **Manual QA Workbook:** Structured test cases covering multi-device real-time sync latency, offline behavior, biometric lock fallback, and elderly-user UI accessibility. *(See `[/docs/QA_Test_Plan.xlsx](https://docs.google.com/spreadsheets/d/1Nlmq5RmwEph0vfpzhGWCevQ4_VZBL5xGbGP0zj6vrRE/edit?usp=sharing)`)*
 
 ---
 
